@@ -2402,6 +2402,11 @@ synckit@^0.11.0:
     "@pkgr/core" "^0.2.0"
     tslib "^2.8.1"
 
+tailwindcss-animated@^2.0.0:
+  version "2.0.0"
+  resolved "https://registry.yarnpkg.com/tailwindcss-animated/-/tailwindcss-animated-2.0.0.tgz#c0b04e9f7fd37b67ecdf046a350673570da41348"
+  integrity sha512-anNNGpxNgjydD8p1lcJjxxH+XbjW6KR8Xs29owTrbcf3tOJ6IRblpyFob43HBkfxFJJTAfFQqugoEG2b1EsR0A==
+
 tailwindcss@4.1.2, tailwindcss@^4.1.2:
   version "4.1.2"
   resolved "https://registry.yarnpkg.com/tailwindcss/-/tailwindcss-4.1.2.tgz#5f1e4b1e336e8433c6e275bd3e6dd4f0f9ea6c47"
