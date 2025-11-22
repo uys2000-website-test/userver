@@ -15,6 +15,7 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.2",
+    "@uys2000/u-server": "file:/home/mehmet/Documents/Code/Package/userver",
     "material-design-icons": "^3.0.1",
     "pinia": "^3.0.1",
     "tailwindcss": "^4.1.2",
