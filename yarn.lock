@@ -892,8 +892,8 @@
   dependencies:
     "@uys2000/u-host" "^0.0.1"
 
-"@uys2000/u-server@file:/home/mehmet/Documents/Code/Package/userver":
-  version "1.0.1"
+"@uys2000/u-server@file:/home/mehmet/Documents/Code/Package/userver/":
+  version "1.0.3"
   dependencies:
     "@uys2000/u-http" "^0.0.1"
 
